@@ -1,0 +1,5 @@
+[
+  { "id": "tarnwell", "hosts": [], "name": "Tarnwell", "accent": "#6A2C70", "accentLight": "#F3EAF4", "accentDark": "#D79BE0", "accentDarkLight": "#3A2A40", "support": "support@tarnwell.example", "tagline": "Set your rules. Keep your limits." },
+  { "id": "aldermoor", "hosts": ["trade.aldermoor.example"], "name": "Aldermoor", "accent": "#0F5C6E", "accentLight": "#E3F0F3", "accentDark": "#6FC4D6", "accentDarkLight": "#1F3A42", "support": "support@aldermoor.example", "tagline": "Rules first. Then trades." },
+  { "id": "brackenfield", "hosts": ["trade.brackenfield.example"], "name": "Brackenfield", "accent": "#8A4B12", "accentLight": "#F7ECE0", "accentDark": "#E7A766", "accentDarkLight": "#42301F", "support": "support@brackenfield.example", "tagline": "Every trade, checked six times." }
+]
